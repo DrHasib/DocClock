@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- clock face with white ring -->
+    <path
+        android:fillColor="#0A1330"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="4.4"
+        android:pathData="M28,54a26,26 0 1,0 52,0a26,26 0 1,0 -52,0z" />
+    <!-- hour ticks -->
+    <path
+        android:strokeColor="#DDE3FF"
+        android:strokeWidth="2.2"
+        android:strokeLineCap="round"
+        android:pathData="M54,32L54,37M54,71L54,76M71,54L76,54M32,54L37,54" />
+    <!-- hands -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.8"
+        android:strokeLineCap="round"
+        android:pathData="M54,54L41.9,44.7M54,54L70.5,42.8" />
+    <!-- orange center -->
+    <path
+        android:fillColor="#FFB02E"
+        android:pathData="M51.1,54a2.9,2.9 0 1,0 5.8,0a2.9,2.9 0 1,0 -5.8,0z" />
+</vector>
